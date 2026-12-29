@@ -1,0 +1,6 @@
+{
+  "name": "La gestion du linéaire : Rendement et rentabilité",
+  "description": "Application pédagogique interactive pour les élèves de Bac Pro MCV permettant de comprendre et maîtriser le calcul du rendement et de la rentabilité d'un rayon et d'un point de vente.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
